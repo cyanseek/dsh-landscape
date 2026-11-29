@@ -270,7 +270,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-29T07:22:22.577Z",
+  "generatedAt": "2026-11-29T20:28:49.232Z",
   "counts": {
     "browser": 399,
     "github": 129,
@@ -281,7 +281,7 @@
     "container": 29,
     "kubernetes": 9,
     "database": 28,
-    "documents": 58,
+    "documents": 59,
     "notifications": 59,
     "vision": 107,
     "audio": 41,
@@ -289,8 +289,8 @@
     "workflow": 118,
     "ide": 41,
     "remote": 60,
-    "mcp": 165,
-    "research": 168,
+    "mcp": 166,
+    "research": 169,
     "observability": 72
   }
 }
