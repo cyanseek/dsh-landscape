@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-06T07:27:31.638Z",
+  "generatedAt": "2026-12-06T20:28:03.510Z",
   "opportunities": [
     {
       "query": "Linear integration",
@@ -18,7 +18,7 @@
     },
     {
       "query": "Jira integration",
-      "verdict": "crowded",
+      "verdict": "partial",
       "confidence": 0.54,
       "missingCapabilities": [
         "jira"
@@ -44,7 +44,7 @@
     },
     {
       "query": "Notion integration",
-      "verdict": "crowded",
+      "verdict": "partial",
       "confidence": 0.54,
       "missingCapabilities": [
         "notion"
