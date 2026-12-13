@@ -270,9 +270,9 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-12T09:30:12.417Z",
+  "generatedAt": "2026-12-13T04:21:45.871Z",
   "counts": {
-    "browser": 398,
+    "browser": 399,
     "github": 127,
     "memory": 108,
     "notion": 0,
@@ -280,16 +280,16 @@
     "jira": 1,
     "container": 28,
     "kubernetes": 10,
-    "database": 32,
+    "database": 31,
     "documents": 62,
     "notifications": 59,
     "vision": 108,
-    "audio": 38,
+    "audio": 37,
     "multi-agent": 78,
     "workflow": 116,
     "ide": 40,
     "remote": 60,
-    "mcp": 167,
+    "mcp": 168,
     "research": 167,
     "observability": 75
   }
