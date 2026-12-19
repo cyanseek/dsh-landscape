@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T21:57:00.142Z",
+  "generatedAt": "2026-12-19T05:06:38.587Z",
   "opportunities": [
     {
       "query": "Linear integration",
@@ -38,7 +38,7 @@
       "closestProjects": [
         "sandbaseai/sandbase-harness",
         "labring/sealos-skills",
-        "xiaods/k8e"
+        "runzhliu/deepseek-harness-docker"
       ],
       "label": "snapshot-derived lead; not a universal gap claim"
     },
