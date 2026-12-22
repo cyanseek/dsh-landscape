@@ -270,7 +270,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T13:56:47.932Z",
+  "generatedAt": "2026-12-22T23:02:41.022Z",
   "counts": {
     "browser": 405,
     "github": 122,
@@ -284,11 +284,11 @@
     "documents": 62,
     "notifications": 58,
     "vision": 110,
-    "audio": 38,
+    "audio": 39,
     "multi-agent": 77,
     "workflow": 119,
     "ide": 44,
-    "remote": 58,
+    "remote": 59,
     "mcp": 171,
     "research": 163,
     "observability": 73
