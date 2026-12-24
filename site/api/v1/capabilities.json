@@ -270,11 +270,11 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-24T05:59:24.498Z",
+  "generatedAt": "2026-12-24T13:48:32.184Z",
   "counts": {
     "browser": 401,
     "github": 123,
-    "memory": 111,
+    "memory": 112,
     "notion": 0,
     "linear": 1,
     "jira": 1,
@@ -289,7 +289,7 @@
     "workflow": 119,
     "ide": 43,
     "remote": 57,
-    "mcp": 171,
+    "mcp": 173,
     "research": 166,
     "observability": 73
   }
