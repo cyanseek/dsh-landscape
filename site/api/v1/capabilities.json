@@ -270,27 +270,27 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-24T22:50:34.280Z",
+  "generatedAt": "2026-12-25T05:56:19.509Z",
   "counts": {
-    "browser": 401,
-    "github": 123,
+    "browser": 399,
+    "github": 119,
     "memory": 112,
     "notion": 0,
     "linear": 1,
     "jira": 1,
-    "container": 29,
+    "container": 28,
     "kubernetes": 9,
-    "database": 33,
+    "database": 32,
     "documents": 61,
     "notifications": 58,
     "vision": 110,
     "audio": 43,
     "multi-agent": 77,
-    "workflow": 119,
-    "ide": 43,
+    "workflow": 120,
+    "ide": 42,
     "remote": 57,
     "mcp": 172,
     "research": 166,
-    "observability": 73
+    "observability": 72
   }
 }

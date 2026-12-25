@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T22:50:34.280Z",
+  "generatedAt": "2026-12-25T05:56:19.509Z",
   "opportunities": [
     {
       "query": "Linear integration",
-      "verdict": "crowded",
+      "verdict": "partial",
       "confidence": 0.54,
       "missingCapabilities": [
         "linear"
