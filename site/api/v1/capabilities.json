@@ -270,7 +270,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-31T23:33:44.916Z",
+  "generatedAt": "2027-01-01T06:49:05.288Z",
   "counts": {
     "browser": 405,
     "github": 122,
@@ -289,8 +289,8 @@
     "workflow": 119,
     "ide": 48,
     "remote": 59,
-    "mcp": 177,
-    "research": 165,
+    "mcp": 178,
+    "research": 167,
     "observability": 74
   }
 }
